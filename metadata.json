@@ -1,0 +1,5 @@
+{
+  "name": "Marvel 1v1: Web Edition",
+  "description": "A browser-based port of the Marvel 1v1 Python game using React and HTML5 Canvas. Features Iron Man, Hulk, Spider-Man, and Thor with unique abilities.",
+  "requestFramePermissions": []
+}
